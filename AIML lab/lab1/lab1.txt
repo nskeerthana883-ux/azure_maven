@@ -1,0 +1,78 @@
+summmary statistics of the numberical features:
+              count         mean          std         min         25%  \
+MedInc      20640.0     3.870671     1.899822    0.499900    2.563400   
+HouseAge    20640.0    28.639486    12.585558    1.000000   18.000000   
+AveRooms    20640.0     5.429000     2.474173    0.846154    4.440716   
+AveBedrms   20640.0     1.096675     0.473911    0.333333    1.006079   
+Population  20640.0  1425.476744  1132.462122    3.000000  787.000000   
+AveOccup    20640.0     3.070655    10.386050    0.692308    2.429741   
+Latitude    20640.0    35.631861     2.135952   32.540000   33.930000   
+Longitude   20640.0  -119.569704     2.003532 -124.350000 -121.800000   
+target      20640.0     2.068558     1.153956    0.149990    1.196000   
+
+                    50%          75%           max  
+MedInc         3.534800     4.743250     15.000100  
+HouseAge      29.000000    37.000000     52.000000  
+AveRooms       5.229129     6.052381    141.909091  
+AveBedrms      1.048780     1.099526     34.066667  
+Population  1166.000000  1725.000000  35682.000000  
+AveOccup       2.818116     3.282261   1243.333333  
+Latitude      34.260000    37.710000     41.950000  
+Longitude   -118.490000  -118.010000   -114.310000  
+target         1.797000     2.647250      5.000010  
+
+ outliers for MedInc:681
+0       8.3252
+1       8.3014
+131    11.6017
+134     8.2049
+135     8.4010
+Name: MedInc, dtype: float64
+
+ outliers for HouseAge:0
+
+ outliers for AveRooms:511
+73     1.714286
+155    8.972868
+511    8.928358
+512    9.210227
+514    9.122715
+Name: AveRooms, dtype: float64
+
+ outliers for AveBedrms:1424
+41    1.248996
+57    1.372951
+59    0.754386
+61    1.260870
+62    1.557377
+Name: AveBedrms, dtype: float64
+
+ outliers for Population:1196
+95     3469.0
+185    4367.0
+283    4985.0
+460    3337.0
+485    3276.0
+Name: Population, dtype: float64
+
+ outliers for AveOccup:711
+89      4.658824
+91     10.272727
+92      5.617647
+200     4.666667
+270    12.234043
+Name: AveOccup, dtype: float64
+
+ outliers for Latitude:0
+
+ outliers for Longitude:0
+
+ outliers for target:1071
+89     5.00001
+140    4.83300
+459    5.00001
+489    4.89600
+493    5.00001
+Name: target, dtype: float64
+1
+​
